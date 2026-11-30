@@ -12,7 +12,7 @@ The weapons extend [zee-gs-weapons](https://github.com/zees-games/zee-gs-weapons
 
 The pack has its own test suite, but little of it has been in front of real players. Please report anything you run into.
 
-![the whole pack](docs/rack.png)
+![the whole pack](https://raw.githubusercontent.com/zees-games/zed-gs-weapons/main/docs/rack.png)
 
 | Slot | Weapons |
 | --- | --- |
