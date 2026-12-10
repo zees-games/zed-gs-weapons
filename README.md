@@ -60,7 +60,7 @@ cd gs-bootstrap
 ./bootstrap.sh
 ```
 
-The large content files are not in git: `./fetch-content.sh` here (or bootstrap) fetches them as pinned in `content.lock.json`.
+The large content files are not in git and not published (zed packs are source packs): `content.lock.json` pins nothing since the pack was never served (2026-12-10).
 
 A ready-to-play bundle is not available yet; it is planned with the games' next release.
 
