@@ -1,6 +1,6 @@
 ![Zed Weapons banner](https://raw.githubusercontent.com/zees-games/zed-gs-weapons/main/docs/banner.png)
 
-Sixteen real-world weapons and zombie-game throwables for GameSpice games: pistols, an Uzi, assault rifles, shotguns, a hunting rifle, a machine gun, two launchers, a flamethrower, a molotov, a pipe bomb and a bile jar. It adds to zee-gs-weapons rather than replacing it, and every number below is a default read straight from the pack's data that a game or server can change without touching the pack.
+Sixteen real-world weapons and zombie-game throwables for GameSpice games: pistols, an Uzi, two assault rifles, a tactical SMG, shotguns, a hunting rifle, a machine gun, two launchers, a flamethrower, a molotov, a pipe bomb and a bile jar. It adds to zee-gs-weapons rather than replacing it, and every number below is a default read straight from the pack's data that a game or server can change without touching the pack.
 
 ### In GameSpice and Fatal Contact
 
@@ -17,7 +17,7 @@ The pack has its own test suite, but little of it has been in front of real play
 | Slot | Weapons |
 | --- | --- |
 | 2 Sidearm | Service Pistol, Silenced Pistol, Uzi |
-| 3 Primary | Assault Carbine, Tactical SMG, Pump Shotgun, Sawed-Off, Hunting Rifle |
+| 3 Primary | Assault Carbine, AK Rifle, Tactical SMG, Pump Shotgun, Sawed-Off, Hunting Rifle |
 | 4 Heavy | Machine Gun, Grenade Launcher, Rocket Launcher, Flamethrower |
 | 5 Thrown | Molotov, Pipe Bomb, Bile Jar |
 
