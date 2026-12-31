@@ -52,7 +52,7 @@ What a throwable does when it lands is up to the game, because gs-weapon spawns 
 
 ## Download / Getting started
 
-This is a content pack for a GameSpice game, not a standalone download. Install [Godot 4.7](https://godotengine.org/download), then let [gs-bootstrap](https://github.com/gamespice-platform/bootstrap) clone the game and link this pack into it:
+This is a content pack for a GameSpice game, not a standalone download. Install [Godot 4.7+](https://godotengine.org/download), then let [gs-bootstrap](https://github.com/gamespice-platform/bootstrap) clone the game and link this pack into it:
 
 ```bash
 git clone https://github.com/gamespice-platform/bootstrap.git
@@ -86,7 +86,7 @@ The pack is also published as a Workshop weapon pack: `provides.json` and `weapo
 
 ## Requirements
 
-Godot 4.7, [zee-gs-weapons](https://github.com/zees-games/zee-gs-weapons) (with its `add_source` support), and what it needs: [gs-core](https://github.com/gamespice-platform/core), [gs-combat](https://github.com/gamespice-platform/combat) and [gs-weapon](https://github.com/gamespice-platform/weapon). [gs-bootstrap](https://github.com/gamespice-platform/bootstrap) fetches them.
+Godot 4.7+, [zee-gs-weapons](https://github.com/zees-games/zee-gs-weapons) (with its `add_source` support), and what it needs: [gs-core](https://github.com/gamespice-platform/core), [gs-combat](https://github.com/gamespice-platform/combat) and [gs-weapon](https://github.com/gamespice-platform/weapon). [gs-bootstrap](https://github.com/gamespice-platform/bootstrap) fetches them.
 
 ## Running it
 
