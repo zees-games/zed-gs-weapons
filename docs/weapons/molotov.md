@@ -4,7 +4,7 @@
 
 <img src="../img/molotov.webp" width="100%" alt="Molotov, studio render">
 
-**Thrown** `molotov`. A bottle that breaks where it lands. In game-zombie-zone it starts a fire; elsewhere the game decides.
+**Thrown** `molotov`. A bottle that breaks where it lands. In game-zombie-zone it starts a fire; elsewhere the game decides. It has no throw GIF because the charge effect covers the hand.
 
 ### Specifications
 
@@ -27,10 +27,7 @@ First-person view.
 
 <table>
 <tr>
-<td align="center"><img src="../media/molotov/attack.gif" width="100%" alt="Molotov: attack"><br>Attack</td>
 <td align="center"><img src="../media/molotov/inspect.gif" width="100%" alt="Molotov: inspect"><br>Inspect</td>
-</tr>
-<tr>
 <td align="center"><img src="../media/molotov/draw.gif" width="100%" alt="Molotov: holster and draw"><br>Holster and draw</td>
 </tr>
 </table>
@@ -40,6 +37,5 @@ First-person view.
 <table>
 <tr>
 <td align="center"><img src="../media/molotov/idle.webp" width="100%" alt="Molotov: at the ready"><br>At the ready</td>
-<td align="center"><img src="../media/molotov/close_up.webp" width="100%" alt="Molotov: up close"><br>Up close</td>
 </tr>
 </table>

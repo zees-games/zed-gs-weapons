@@ -4,7 +4,7 @@
 
 <img src="../img/pipe_bomb.webp" width="100%" alt="Pipe Bomb, studio render">
 
-**Thrown** `pipe_bomb`. The biggest splash of any weapon in the pack. In game-zombie-zone it beeps, draws the horde and goes off.
+**Thrown** `pipe_bomb`. The biggest splash of any weapon in the pack. In game-zombie-zone it beeps, draws the horde and goes off. It has no in-game captures yet because its model renders near-white.
 
 ### Specifications
 
@@ -21,26 +21,3 @@
 | Weight | 0.4 kg |
 
 *Rates are the time between shots and ignore reloading; rpm is the cyclic rate of an automatic weapon.*
-
-### In action
-
-First-person view.
-
-<table>
-<tr>
-<td align="center"><img src="../media/pipe_bomb/attack.gif" width="100%" alt="Pipe Bomb: attack"><br>Attack</td>
-<td align="center"><img src="../media/pipe_bomb/inspect.gif" width="100%" alt="Pipe Bomb: inspect"><br>Inspect</td>
-</tr>
-<tr>
-<td align="center"><img src="../media/pipe_bomb/draw.gif" width="100%" alt="Pipe Bomb: holster and draw"><br>Holster and draw</td>
-</tr>
-</table>
-
-### Screenshots
-
-<table>
-<tr>
-<td align="center"><img src="../media/pipe_bomb/idle.webp" width="100%" alt="Pipe Bomb: at the ready"><br>At the ready</td>
-<td align="center"><img src="../media/pipe_bomb/close_up.webp" width="100%" alt="Pipe Bomb: up close"><br>Up close</td>
-</tr>
-</table>

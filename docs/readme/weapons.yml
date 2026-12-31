@@ -48,10 +48,10 @@ weapons:
     blurb: A short cone of fire from its own fuel tank, with no reload. Tagged incendiary, so a game can set what it hits alight. It has no firing GIF because the capture shows no flame.
   molotov:
     class: Thrown
-    blurb: A bottle that breaks where it lands. In game-zombie-zone it starts a fire; elsewhere the game decides.
+    blurb: A bottle that breaks where it lands. In game-zombie-zone it starts a fire; elsewhere the game decides. It has no throw GIF because the charge effect covers the hand.
   pipe_bomb:
     class: Thrown
-    blurb: The biggest splash of any weapon in the pack. In game-zombie-zone it beeps, draws the horde and goes off.
+    blurb: The biggest splash of any weapon in the pack. In game-zombie-zone it beeps, draws the horde and goes off. It has no in-game captures yet because its model renders near-white.
   bile_jar:
     class: Thrown
-    blurb: A jar that breaks where it lands. In game-zombie-zone it pulls nearby zombies to the spot.
+    blurb: A jar that breaks where it lands. In game-zombie-zone it pulls nearby zombies to the spot. It has no throw GIF because the charge effect covers the hand.

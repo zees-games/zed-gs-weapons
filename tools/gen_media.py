@@ -22,10 +22,13 @@ CLIPS = ("fire", "reload", "attack", "inspect", "draw")
 # the close-up still: seconds into the inspect clip
 CLOSE_UP = 0.8
 # weapons that get no media (broken model or texture)
-NO_MEDIA = ()
+# the pipe bomb model renders near-white in daylight
+NO_MEDIA = ("pipe_bomb",)
 # single stills and GIFs that do not look good enough to publish (judged on contact sheets): (weapon, page file name)
 # the flamethrower draws no flame in the capture, so a firing GIF would show nothing happening
-SKIP = (("flamethrower", "fire"),)
+# a charged throw draws a blue energy ball over the hand, and the arm swings across the frame; the molotov close-up cuts the bottle neck
+SKIP = (("flamethrower", "fire"), ("molotov", "attack"), ("bile_jar", "attack"),
+        ("molotov", "close_up"))
 FPS_IN = 10
 
 
@@ -64,6 +67,8 @@ def main():
     open(os.path.join(OUT, ".gdignore"), "a").close()
     for wid in ids:
         if wid in NO_MEDIA:
+            for old in glob.glob(os.path.join(OUT, wid, "*")):
+                os.remove(old)
             continue
         clips = os.path.join(args.clips, wid)
         idle = os.path.join(clips, "idle")

@@ -4,7 +4,7 @@
 
 <img src="../img/bile_jar.webp" width="100%" alt="Bile Jar, studio render">
 
-**Thrown** `bile_jar`. A jar that breaks where it lands. In game-zombie-zone it pulls nearby zombies to the spot.
+**Thrown** `bile_jar`. A jar that breaks where it lands. In game-zombie-zone it pulls nearby zombies to the spot. It has no throw GIF because the charge effect covers the hand.
 
 ### Specifications
 
@@ -27,10 +27,7 @@ First-person view.
 
 <table>
 <tr>
-<td align="center"><img src="../media/bile_jar/attack.gif" width="100%" alt="Bile Jar: attack"><br>Attack</td>
 <td align="center"><img src="../media/bile_jar/inspect.gif" width="100%" alt="Bile Jar: inspect"><br>Inspect</td>
-</tr>
-<tr>
 <td align="center"><img src="../media/bile_jar/draw.gif" width="100%" alt="Bile Jar: holster and draw"><br>Holster and draw</td>
 </tr>
 </table>

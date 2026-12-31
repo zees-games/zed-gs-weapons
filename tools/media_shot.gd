@@ -25,6 +25,8 @@ const FRAMING := {
 	"bile_jar": [62.0, Vector3(0.14, 0.0, -0.25)],
 }
 const DEFAULT_FRAMING := [62.0, Vector3(-0.07, 0.05, -0.55)]
+## Where a draw clip starts in the deploy (0 to 1): below this these are mostly off screen.
+const DRAW_FROM := {"flamethrower": 0.45, "molotov": 0.4, "bile_jar": 0.4}
 ## Extra kit props in view, so the frames are not a bare lawn: [prop id, position, yaw].
 const DRESSING := [
 	["graveyard_crypt-small", [-2.0, 0.0, -25.0], 0.0],
@@ -182,8 +184,9 @@ func _shoot(id: StringName, still: bool) -> bool:
 					tick += 1
 		# Draw and inspect are the view model's own motion: the sim is left alone so it cannot override them.
 		var sim := not spec.has("draw") and not spec.has("inspect")
+		var draw_from: float = DRAW_FROM.get(String(id), 0.0)
 		if spec.has("draw"):
-			view.call("on_deploy", 0.0)
+			view.call("on_deploy", draw_from)
 		var deploy := maxf(float(def.get("deploy_ticks")) / TICK_RATE, 0.3)
 		var dir := "res://screenshots/media/%s/%s" % [id, clip]
 		DirAccess.make_dir_recursive_absolute(dir)
@@ -202,7 +205,7 @@ func _shoot(id: StringName, still: bool) -> bool:
 					_tick(rig, view, tick + done, buttons)
 				else:
 					if spec.has("draw"):
-						view.call("on_deploy", clampf((t - spec["draw"]) / deploy, 0.0, 1.0))
+						view.call("on_deploy", lerpf(draw_from, 1.0, clampf((t - spec["draw"]) / deploy, 0.0, 1.0)))
 					elif not inspected and t >= spec["inspect"]:
 						inspected = true
 						if not view.call("inspect"):
