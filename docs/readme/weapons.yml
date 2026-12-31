@@ -45,7 +45,7 @@ weapons:
     blurb: One rocket, the biggest blast in the pack and a long reload. Save it for the big ones.
   flamethrower:
     class: Heavy
-    blurb: A short cone of fire from its own fuel tank, with no reload. Tagged incendiary, so a game can set what it hits alight.
+    blurb: A short cone of fire from its own fuel tank, with no reload. Tagged incendiary, so a game can set what it hits alight. It has no firing GIF because the capture shows no flame.
   molotov:
     class: Thrown
     blurb: A bottle that breaks where it lands. In game-zombie-zone it starts a fire; elsewhere the game decides.
