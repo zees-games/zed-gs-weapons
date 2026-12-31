@@ -771,7 +771,7 @@ func _profiles() -> void:
 	_check("a set upgrade changes an int field", choke.ok and (choke.value["def"].tuning as GSWeaponBallistics).pellets == 9)
 	_check("an unknown weapon is refused", not ZedWeaponPack.upgraded(&"ghost", []).ok)
 	var wrote := ZeeDefExport.write_cfg("user://zed_profiles_export", "zed_weapons", ZedDefExport.TITLE, ZedDefExport.own_weapons())
-	_check("the export writes every profile and the upgrade folders", wrote.ok and FileAccess.file_exists("user://zed_profiles_export/cfg/addons/zed_weapons/weapon/ak_rifle/upgrades/extended_mag.yml") and FileAccess.file_exists("user://zed_profiles_export/cfg/addons/zed_weapons/weapon/uzi.yml"))
+	_check("the export writes every profile and the upgrade folders", wrote.ok and FileAccess.file_exists("user://zed_profiles_export/cfg/addon/zed_weapons/weapon/ak_rifle/upgrades/extended_mag.yml") and FileAccess.file_exists("user://zed_profiles_export/cfg/addon/zed_weapons/weapon/uzi.yml"))
 	ZedWeaponPack.base_roots = saved_roots
 	_end()
 

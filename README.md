@@ -6,7 +6,7 @@ Sixteen real-world weapons and zombie-game throwables for GameSpice games: pisto
 
 - **GameSpice:** the pack is published to the Workshop as `gamemann/zed-gs-weapons`, beside `gamemann/zee-gs-weapons`, which it needs. A server lists both in its pack overlay, so players get them with the server and there is nothing to install. The weapons appear in the spawn menu under Sidearms, Primary, Heavy and Thrown.
 - **Fatal Contact:** FC's own weapons are [fc-weapons](https://github.com/zees-games/fc-weapons). An FC server can add this pack and zee-gs-weapons to its overlay for extra weapons.
-- **Your own Godot game:** link `addons/zed_weapons` beside `addons/zee_weapons` and call `ZedWeaponPack.install()`, as in [Using it](#using-it). Server owners retune any weapon in `cfg/addons/zed_weapons/weapon/<id>.yml`.
+- **Your own Godot game:** link `addons/zed_weapons` beside `addons/zee_weapons` and call `ZedWeaponPack.install()`, as in [Using it](#using-it). Server owners retune any weapon in `cfg/addon/zed_weapons/weapon/<id>.yml`.
 
 The weapons extend [zee-gs-weapons](https://github.com/zees-games/zee-gs-weapons) with a real-world look. Made for [game-zombie-zone](https://github.com/zees-games/game-zombie-zone). Any game that uses zee-gs-weapons can carry both packs at once. It is part of the [**GameSpice collection**](https://gamespice.net) for Godot 4.
 

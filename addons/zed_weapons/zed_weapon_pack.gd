@@ -113,7 +113,7 @@ const WEIGHTS := {
 	&"hunting_rifle": 5.0, &"assault_carbine": 4.0, &"machine_gun": 6.0, &"grenade_launcher": 6.0,
 	&"rocket_launcher": 6.0, &"flamethrower": 6.0, &"molotov": 0.4, &"pipe_bomb": 0.4, &"bile_jar": 0.4,
 }
-## The config addon name profiles are read under (`cfg/addons/zed_weapons/weapon`); see [GSWeaponProfiles].
+## The config addon name profiles are read under (`cfg/addon/zed_weapons/weapon`); see [GSWeaponProfiles].
 const ADDON := "zed_weapons"
 ## The game id for the game tier (`cfg/game/<game>/weapon`); empty skips it.
 static var game: String = ""
